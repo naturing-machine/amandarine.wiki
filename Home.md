@@ -1,4 +1,4 @@
-### Welcome to the NatheRusher wiki!
+### Welcome to the NatheRUSHER wiki!
 อีกนานกว่าจะได้เริ่มจริงจัง ตอนนี้สุขภาพยังไม่พร้อม คิดว่าราว ๆ กลางปีถึงจะได้เริ่มงานค่ะ
 
 ### ลำดับงาน
