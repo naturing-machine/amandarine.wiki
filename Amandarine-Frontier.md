@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/enirehtan/amandarine/master/Resources/amandarine-story-1.jpg" width="500">
 
-Amandarine Frontier เป็นเรื่องราวของเด็กสาว Amandarine ที่เกิดในหมู่บ้านเล็ก ๆ ชื่อ Mandarina โชคไม่ดีนัก Amandarine สุขภาพไม่ดีมาตั้งแต่เกิด ครอบครัวของเธอพยายามรักษาแต่เธอก็ไม่ดีขึ้น เธอต้องทนทรมานกับโรคร้ายมาตั้งแต่เด็ก หมอบอกว่าเธออาจจะตายเมื่อไหร่ก็ได้ แต่แม้จะเจ็บป่วย เธอก็ยังเติบโตขึ้นมาเรื่อย ๆ จนกระทั่งวันหนึ่งเมื่อเธออายุครบ 18 ปี...
+Amandarine🍊Frontier เป็นเรื่องราวของเด็กสาว Amandarine ที่เกิดในหมู่บ้านเล็ก ๆ ชื่อ Mandarina โชคไม่ดีนัก Amandarine สุขภาพไม่ดีมาตั้งแต่เกิด ครอบครัวของเธอพยายามรักษาแต่เธอก็ไม่ดีขึ้น เธอต้องทนทรมานกับโรคร้ายมาตั้งแต่เด็ก หมอบอกว่าเธออาจจะตายเมื่อไหร่ก็ได้ แต่แม้จะเจ็บป่วย เธอก็ยังเติบโตขึ้นมาเรื่อย ๆ จนกระทั่งวันหนึ่งเมื่อเธออายุครบ 18 ปี...
 
 <img src="https://raw.githubusercontent.com/enirehtan/amandarine/master/Resources/amandarine-story-2.jpg" width="500">
 
