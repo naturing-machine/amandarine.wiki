@@ -16,9 +16,11 @@ Amandarine Frontier เป็นเรื่องราวของเด็ก
 
 &nbsp;&nbsp;&nbsp;&nbsp;Natherine, she is all they claim  
 &nbsp;&nbsp;&nbsp;&nbsp;With her eyes of night and lips as bright as flame  
-&nbsp;&nbsp;&nbsp;&nbsp;Natherine, when she dances by, senoritas stare and caballeros sigh  
+&nbsp;&nbsp;&nbsp;&nbsp;Natherine, when she dances by,
+&nbsp;&nbsp;&nbsp;&nbsp;senoritas stare and caballeros sigh  
 &nbsp;&nbsp;&nbsp;&nbsp;And I've seen toasts to Natherine  
 &nbsp;&nbsp;&nbsp;&nbsp;Raised in every bar across the Argentine  
-&nbsp;&nbsp;&nbsp;&nbsp;Yes, she has them all on the run, and their hearts belong to just one  
+&nbsp;&nbsp;&nbsp;&nbsp;Yes, she has them all on the run,
+&nbsp;&nbsp;&nbsp;&nbsp;and their hearts belong to just one  
 &nbsp;&nbsp;&nbsp;&nbsp;Their hearts belong to Natherine  
 
