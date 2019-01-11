@@ -14,13 +14,13 @@
 
 เขาบอกต่อว่า ให้เธอเอาเปลือกไปต้มกับน้ำขิง จะได้ยามาหนึ่งชนิดที่สามารถต่ออายุเธอให้ยาวนานขึ้น แต่การจะรักษาให้หายขาดนั้น จะต้องนำเมล็ดของมันไปปลูกในทิศทั้งแปด แล้วคอยกินผลของมันสลับกันไป เธอก็จะแข็งแรงเหมือนกับหายจากโรคนี้ในที่สุด Amandarine ร้องไห้ขอบคุณเขาด้วยความยินดี จากนั้น ลกเจ๊ก ก็ยืนขึ้น ปัดฝุ่นที่ขาแล้วเริ่มบรรเลงอูคูเลเล่ ร้องเพลงนี้ขึ้นมาพร้อม ๆ กับเดินจากไป...
 
-&nbsp;&nbsp;&nbsp;&nbsp;Natherine, she is all they claim  
-&nbsp;&nbsp;&nbsp;&nbsp;With her eyes of night and lips as bright as flame  
-&nbsp;&nbsp;&nbsp;&nbsp;Natherine, when she dances by,  
-&nbsp;&nbsp;&nbsp;&nbsp;Senoritas stare and caballeros sigh  
-&nbsp;&nbsp;&nbsp;&nbsp;And I've seen toasts to Natherine  
-&nbsp;&nbsp;&nbsp;&nbsp;Raised in every bar across the Argentine  
-&nbsp;&nbsp;&nbsp;&nbsp;Yes, she has them all on the run,  
-&nbsp;&nbsp;&nbsp;&nbsp;And their hearts belong to just one  
-&nbsp;&nbsp;&nbsp;&nbsp;Their hearts belong to Natherine  
+&nbsp;&nbsp;&nbsp;&nbsp;_Natherine, she is all they claim_  
+&nbsp;&nbsp;&nbsp;&nbsp;_With her eyes of night and lips as bright as flame_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Natherine, when she dances by,_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Senoritas stare and caballeros sigh_  
+&nbsp;&nbsp;&nbsp;&nbsp;_And I've seen toasts to Natherine_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Raised in every bar across the Argentine_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Yes, she has them all on the run,_  
+&nbsp;&nbsp;&nbsp;&nbsp;_And their hearts belong to just one_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Their hearts belong to Natherine_  
 
