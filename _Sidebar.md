@@ -1,1 +1,1 @@
-Beta Site[▶ ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᵀʰᵉᴿᵘⁿ](https://enirehtan.firebaseapp.com)
+[▶ ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᵀʰᵉᴿᵘⁿ](https://enirehtan.firebaseapp.com) (beta)
