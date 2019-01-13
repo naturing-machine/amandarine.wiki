@@ -14,7 +14,7 @@
 
 เขาบอกต่อว่า ให้เธอเอาเปลือกไปต้มกับน้ำขิง จะได้ยามาหนึ่งชนิดที่สามารถต่ออายุเธอให้ยาวนานขึ้น แต่การจะรักษาให้หายขาดนั้น จะต้องนำเมล็ดของมันไปปลูกในทิศทั้งแปด แล้วคอยกินผลของมันสลับกันไป เธอก็จะแข็งแรงเหมือนกับหายจากโรคนี้ในที่สุด Amandarine ร้องไห้ขอบคุณเขาด้วยความยินดี จากนั้น ลกเจ๊ก ก็ยืนขึ้น ปัดฝุ่นที่ขาแล้วเริ่มบรรเลงอูคูเลเล่ ร้องเพลงนี้ขึ้นมาพร้อม ๆ กับเดินจากไป...
 
-&nbsp;&nbsp;&nbsp;&nbsp;_❝****Natherine, she is all they claim_  
+&nbsp;&nbsp;&nbsp;&nbsp;_❝Natherine, she is all they claim_  
 &nbsp;&nbsp;&nbsp;&nbsp;_With her eyes of night and lips as bright as flame_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Natherine, when she dances by,_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Senoritas stare and caballeros sigh_  
