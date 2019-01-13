@@ -1,0 +1,1 @@
+[[เนื้อเรื่อง|Amandarine Frontier]] [[หน้าหลัก|Home]] [[พัฒนา|Developments]]
