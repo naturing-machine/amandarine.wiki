@@ -1,5 +1,7 @@
 ## Welcome to the Amandarine Frontier wiki!
-อีกนานกว่าจะได้เริ่มจริงจัง ตอนนี้สุขภาพยังไม่พร้อม คิดว่าราว ๆ กลางปีถึงจะได้ลงเต็มตัวค่ะ 
+Yet another browser game, based on a true story with a frenetic touch. A tale of a young maiden who went running a race against her own shadow.
+
+_อีกนานกว่าจะได้เริ่มจริงจัง ตอนนี้สุขภาพยังไม่พร้อม คิดว่าราว ๆ กลางปีถึงจะได้ลงเต็มตัวค่ะ _
 
 ### เว็บไซต์
 [https://enirehtan.firebaseapp.com](https://enirehtan.firebaseapp.com) จะเป็นเว็บชั่วคราวสำหรับทดสอบเกม ในเกมภาคต่อ ๆ ไปหรือมีระบบออนไลน์จะย้ายไปใช้ชื่ออื่นที่เหมาะสมกว่า
