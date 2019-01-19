@@ -1,5 +1,8 @@
 # ลำดับงานและการพัฒนา
 ## ระบบวิ่ง ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᴰᵃᴿᵘⁿ
+
+(Please only use **SIMPLE** English in this section)
+
 ส่วนนี้จะเป็นส่วนเกมเพลย์หลัก นับเป็นภาคแรกของเกมและเฟสแรกของงาน ตัวเกมจะไม่มีการเล่นตามเนื้อเรื่องนอกจาก Amandarine วิ่งไปเรื่อย ๆ การบังคับใช้การแตะหน้าจอหรือกดเสปซบาร์เพื่อกระโดด กดลงเพื่อสไลด์ตัวลอดสิ่งกีดขวาง การสไลด์ตัวยังไม่แน่ใจว่าในแบบโมบายล์จะใช้การควบคุมอย่างไร มีฟังก์ชันที่รอการพัฒนาตามลำดับคือ
 1. Try out new sliding sprites. :heavy_check_mark:
 1. Dust trail simulator, thinking of scaling a few circles up and down and that's it. This could be turned into a simple particle system in future for sparkling, glittering and such.  :heavy_check_mark:
