@@ -7,6 +7,7 @@
 1. Replace ducking with sliding based on the new jumping system.
 1. ไอเทมลอย ตรงข้ามกับสิ่งกีดขวางคือต้องคอยเก็บ เช่น เค้กส้ม
 1. Hopping obstacles.
+1. Replace red ducks' pixel-based height alteration with the new hopping system.
 1. ฉาก ทำให้หลากหลายขึ้นด้วย silhouette เช่นภูเขา ต้นไม้ไกล ๆ บ้าน หรืออะไรที่แสดงเอกลักษณ์ของเส้นทางที่วิ่งอยู่
 1. ปรับปรุงกราฟิกส์ให้สไตล์สอดคล้องกันมากขึ้น
 1. ทำกราฟิกส์ไตเติ้ลหัวเกม
