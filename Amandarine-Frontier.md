@@ -25,6 +25,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;_Their hearts belong to Natherine_ 🎵  
 
 `
-https://soundcloud.com/ytqszgk0fnnv/nthr/s-r5Uvr
-https://en.wikipedia.org/wiki/Tangerine_(1941_song)
+[Game Audio บน SoundCloud](https://soundcloud.com/ytqszgk0fnnv/nthr/s-r5Uvr)
+[เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song))
 `
