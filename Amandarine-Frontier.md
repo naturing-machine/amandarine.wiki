@@ -24,5 +24,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;_And their hearts belong to just one_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Their hearts belong to Natherine_ 🎵  
 
-* [Game Audio บน SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition)
+* [Game Audio บน SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition-1/s-FVx13)
 * [เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song)) ([ฟังบน YouTube](https://www.youtube.com/watch?v=k0ZqSXDvTEY))
