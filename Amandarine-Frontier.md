@@ -25,5 +25,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;_Their hearts belong to Natherine_ 🎵  
 
 * [Game Audio บน SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition-1/s-FVx13)
-* [เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song)) ([ฟังบน YouTube](https://www.youtube.com/watch?v=k0ZqSXDvTEY))
+* [เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song)) ([เวอร์ชัน Frank Sinatra YouTube](https://www.youtube.com/watch?v=k0ZqSXDvTEY))
 * [Game Play Audio (ตัด lead ออก) บน SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-game-play/s-jtUPd)
