@@ -24,6 +24,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;_And their hearts belong to just one_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Their hearts belong to Natherine_ 🎵  
 
-* [Intro @ SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition-1/s-FVx13)
-* [Game Play @ SoundCloud](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-game-play-1/s-xlFme)
+* [Intro](https://raw.githubusercontent.com/enirehtan/amandarine/master/public/assets/sounds/tangerine-amandarine-frontier-edition.flac)
+* [Game Play](https://raw.githubusercontent.com/enirehtan/amandarine/master/public/assets/sounds/tangerine-amandarine-frontier-game-play.flac)
 * [เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song)) ([เวอร์ชัน Frank Sinatra YouTube](https://www.youtube.com/watch?v=k0ZqSXDvTEY))
