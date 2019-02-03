@@ -7,7 +7,9 @@
 1. Try out new sliding sprites. :heavy_check_mark:
 1. Dust trail simulator, thinking of scaling a few circles up and down and that's it. This could be turned into a simple particle system in future for sparkling, glittering and such.  :heavy_check_mark:
 1. Rewrite jumping mechanism. :heavy_check_mark:
-1. Replace _ducking_ with _sliding_ based on the new jumping system.
+1. Replace _ducking_ with _sliding_ based on the new jumping system. :heavy_check_mark:
+1. Frame decoration.
+1. Title & story scene. << Going Silver
 1. ไอเทมลอย ตรงข้ามกับสิ่งกีดขวางคือต้องคอยเก็บ เช่น เค้กส้ม
 1. Hopping obstacles.
 1. Replace red ducks' pixel-based height alteration with the new hopping system.
