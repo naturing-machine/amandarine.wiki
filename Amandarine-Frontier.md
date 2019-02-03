@@ -26,4 +26,5 @@
 
 * [Intro 🎵](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition-passes)
 * [Intro (#nofilter)](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-edition/s-QzvbT)
+* [Game Play](https://soundcloud.com/ytqszgk0fnnv/tangerine-amandarine-frontier-game-play/s-Rx1j9)
 * [เพลงต้นฉบับ](https://en.wikipedia.org/wiki/Tangerine_(1941_song)) ([เวอร์ชัน Frank Sinatra YouTube](https://www.youtube.com/watch?v=k0ZqSXDvTEY))
