@@ -8,9 +8,9 @@
 1. Dust trail simulator, thinking of scaling a few circles up and down and that's it. This could be turned into a simple particle system in future for sparkling, glittering and such.  :heavy_check_mark:
 1. Rewrite jumping mechanism. :heavy_check_mark:
 1. Replace _ducking_ with _sliding_ based on the new jumping system. :heavy_check_mark:
+1. Intro music. :white_check_mark: _check_mark:
 1. Frame decoration.
 1. Title graphics.
-1. Intro music.
 1. Story scene.
 1. iOS & Mobile << Going Silver
 1. การทำให้เล่นฉากเดิมซ้ำได้ อาจเปลี่ยนจากระบบวิ่งไปสุ่มไปเป็นการบันทึกฉากแบบจำกัดระยะทาง แต่อาจจะใช้วิธีเก็บ seeding number อย่างเดียวก็ได้ ต้องลองไล่โค้ดดูว่าตัว T-Rex Runner มีการใช้แฟคเตอร์เวลาที่คลาดเคลื่อนได้เข้ามากำหนดจุดวางระยะหรือไม่ แต่การบันทึกฉากแบบออกแบบเองได้ก็จำเป็นสำหรับการวิ่งหลบที่ซับซ้อนขึ้น
