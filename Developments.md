@@ -13,7 +13,7 @@
 1. Title graphics.
 1. Story scene.
 1. iOS & Mobile
-1. WebComponents port
+1. WebComponents + Polymer port
 1. Ranking << Going Silver
 1. การทำให้เล่นฉากเดิมซ้ำได้ อาจเปลี่ยนจากระบบวิ่งไปสุ่มไปเป็นการบันทึกฉากแบบจำกัดระยะทาง แต่อาจจะใช้วิธีเก็บ seeding number อย่างเดียวก็ได้ ต้องลองไล่โค้ดดูว่าตัว T-Rex Runner มีการใช้แฟคเตอร์เวลาที่คลาดเคลื่อนได้เข้ามากำหนดจุดวางระยะหรือไม่ แต่การบันทึกฉากแบบออกแบบเองได้ก็จำเป็นสำหรับการวิ่งหลบที่ซับซ้อนขึ้น
 1. ไอเทมลอย ตรงข้ามกับสิ่งกีดขวางคือต้องคอยเก็บ เช่น เค้กส้ม
@@ -23,12 +23,6 @@
 1. ปรับปรุงกราฟิกส์ให้สไตล์สอดคล้องกันมากขึ้น
 1. Implement fog gradient, this can be used to replace the intro CSS animation, ie. using the gradient to limit the visible area to Amandarine while in idling state and/or darken distant obstacles during the night.
 1. Rethink of audio system.
-
-## Web Component
-เปลี่ยนให้เกมอยู่ในรูปของ Web Component เพื่อพัฒนาต่อได้ง่าย จะใช้ Polymer ในการพัฒนาทั้งหมด
-
-## ระบบ Ranking
-การเชื่อมต่อกับโพรไฟล์ของผู้ใช้ ทวิตเตอร์ และ เฟซบุ๊ก โดยในส่วนนี้จะใช้ระบบผู้ใช้ของ Firebase
 
 ## เนื้อเรื่องและเกมแบบออนไลน์
 ออกแบบระบบเกมเพื่อเล่นแบบเนื้อเรื่อง เช่นให้มีการเดินทางระหว่างเมือง ซื้อที่ดินปลูกส้ม ทำร้านขายเค้กส้ม ~~เปิดร้านข้าวแกงพะแนงไก่~~ เก็บเงิน
