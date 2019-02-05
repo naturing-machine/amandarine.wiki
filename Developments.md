@@ -8,7 +8,7 @@
 1. Dust trail simulator, thinking of scaling a few circles up and down and that's it. This could be turned into a simple particle system in future for sparkling, glittering and such.  :heavy_check_mark:
 1. Rewrite jumping mechanism. :heavy_check_mark:
 1. Replace _ducking_ with _sliding_ based on the new jumping system. :heavy_check_mark:
-1. Intro music. :white_check_mark: _check_mark:
+1. Intro music. :white_check_mark:
 1. Frame decoration.
 1. Title graphics.
 1. Story scene.
