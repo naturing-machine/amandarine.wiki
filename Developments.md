@@ -41,5 +41,5 @@
 # ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟🍊🚀ᵗʳⁱˡᵒᵍʸ
 * [[ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᴰᵃᴿᵘⁿ|Development/On Da Run]]
 * [[ᵃᵐᵃⁿᵈᵃʳ!ⁿᵉ🚀ᶠʳᵒⁿᵗ!ᵉʳ|Development/Frontier]]
-* [[ᵃᵐᵃⁿᵈᵃʳiⁿᵉ🚀ᶠʳᵒⁿᵗiᵉʳ ┃Development/STAR CITRUS|STAR CITRUS]]
+* [[ᵃᵐᵃⁿᵈᵃʳiⁿᵉ🚀ᶠʳᵒⁿᵗiᵉʳ ┃ STAR CITRUS|Development/STAR CITRUS]]
 
