@@ -9,7 +9,7 @@
 1. Rewrite jumping mechanism. :heavy_check_mark:
 1. Replace _ducking_ with _sliding_ based on the new jumping system. :heavy_check_mark:
 1. Intro music. :white_check_mark:
-1. Frame decoration.
+1. Frame decoration. :heavy_check_mark: 
 1. Title graphics.
 1. Story scene.
 1. iOS & Mobile
