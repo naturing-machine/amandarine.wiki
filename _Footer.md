@@ -1,1 +1,1 @@
-[เล่น](https://enirehtan.firebaseapp.com/) ⋮ [[เนื้อเรื่อง|Amandarine Frontier]] ⋮ [[หน้าหลัก|Home]] ⋮ [[พัฒนา|Developments]] ⋮ [[ร่วมงาน|Contributions]]
+[เล่น](https://amandarine-frontier.firebaseapp.com) ⋮ [[เนื้อเรื่อง|Amandarine Frontier]] ⋮ [[หน้าหลัก|Home]] ⋮ [[พัฒนา|Developments]] ⋮ [[ร่วมงาน|Contributions]]
