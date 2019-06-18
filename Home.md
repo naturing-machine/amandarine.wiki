@@ -3,8 +3,12 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 
 _อีกนานกว่าจะได้เริ่มจริงจัง ตอนนี้สุขภาพยังไม่พร้อม คิดว่าราว ๆ กลางปีถึงจะได้ลงเต็มตัวค่ะ_
 
-### เว็บไซต์
-[https://enirehtan.firebaseapp.com](https://enirehtan.firebaseapp.com) ใช้สำหรับทดสอบและพัฒนา และจะใช้ [https://amandarine-frontier.firebaseapp.com](https://amandarine-frontier.firebaseapp.com) สำหรับผู้ใช้ทั่วไป
+### เว็บไซต์สำหรับตัวเกม
+
+เป็น host เดียวกัน
+* [https://amandarine-frontier.web.app](https://amandarine-frontier.web.app)
+* [https://amandarine-frontier.firebaseapp.com](https://amandarine-frontier.firebaseapp.com)
+
 ## เนื้อเรื่อง
 
 ชื่อ Amandarine Frontier มาจาก A Mandarine ส่วน Frontier หมายถึงเรื่องราวการเดินทางของ Amandarine ไปยังดินแดนต่าง ๆ เพื่อปลูกส้มที่จะนำมาปรุงยาอายุวัฒนะ
