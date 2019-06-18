@@ -3,7 +3,7 @@
 
 (Please only use **SIMPLE** English in this section)
 
-**ส่วนนี้จะถูกย้ายเข้าไปอยู่ในหน้า [https://github.com/naturing-machine/amandarine/projects](Projects)**
+**ส่วนนี้จะถูกย้ายเข้าไปอยู่ในหน้า [Projects](https://github.com/naturing-machine/amandarine/projects)**
 
 [[Development/On Da Run]] นอกจากจะเป็นส่วนเกมเพลย์หลัก ยังนับเป็นภาคแรกของเกมและเฟสแรกของงาน ตัวเกมจะไม่มีการเล่นตามเนื้อเรื่องนอกจาก Amandarine ที่จะวิ่งไปเรื่อย ๆ การบังคับใช้การแตะหน้าจอหรือกดเสปซบาร์เพื่อกระโดด กดลงเพื่อสไลด์ตัวลอดสิ่งกีดขวาง มีฟังก์ชันที่รอการพัฒนาตามลำดับคือ
 1. Try out new sliding sprites. :heavy_check_mark:
