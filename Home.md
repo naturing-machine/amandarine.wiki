@@ -13,6 +13,6 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 
 ชื่อ Amandarine Frontier มาจาก A Mandarine ส่วน Frontier หมายถึงเรื่องราวการเดินทางของ Amandarine ไปยังดินแดนต่าง ๆ เพื่อปลูกส้มที่จะนำมาปรุงยาอายุวัฒนะ
 
-[[อ่านเนื้อเรื่องหลัก ᵃᵐᵃⁿᵈᵃʳ!ⁿᵉ🍊ᶠʳᵒⁿᵗ!ᵉʳ|Amandarine Frontier]]
+[[อ่านเนื้อเรื่องหลัก Amandarine🍊Frontier|Amandarine Frontier]]
 
 เกมจะแบ่งการพัฒนาออกเป็น 3 ภาคย่อย อ่าน [[ลำดับงานและการพัฒนา|Developments]]
