@@ -38,8 +38,8 @@
 
 อ่าน [[การร่วมงาน|Contributions]]
 
-# ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟🍊🚀ᵗʳⁱˡᵒᵍʸ
-* [[ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᴰᵃᴿᵘⁿ|Development/On Da Run]]
-* [[ᵃᵐᵃⁿᵈᵃʳ!ⁿᵉ🍊ᶠʳᵒⁿᵗ!ᵉʳ|Development/Frontier]]
-* [[ᵃᵐᵃⁿᵈᵃʳiⁿᵉ🚀ᶠʳᵒⁿᵗiᵉʳ ┃ STAR CITRUS|Development/STAR CITRUS]]
+# AMANDARINE 👟🍊🚀 TRILOGY
+* [[Amandarine 👟 OnDaRun|Development/On Da Run]]
+* [[Amandarine 🍊 Frontier|Development/Frontier]]
+* [[Amandarine 🚀 Frontier ┃ STAR CITRUS|Development/STAR CITRUS]]
 
