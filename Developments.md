@@ -1,5 +1,5 @@
 # ลำดับงานและการพัฒนา
-## ระบบวิ่ง ᵃᵐᵃⁿᵈᵃʳⁱⁿᵉ👟ᴼⁿᴰᵃᴿᵘⁿ
+## ระบบวิ่ง Amandarine 👟 OnDaRun
 
 **ส่วนนี้จะถูกย้ายเข้าไปอยู่ในหน้า [Projects](https://github.com/naturing-machine/amandarine/projects)**
 
