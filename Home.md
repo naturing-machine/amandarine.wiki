@@ -5,9 +5,16 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 
 ### เว็บไซต์สำหรับตัวเกม
 
-เป็น host เดียวกัน
+เซิร์ฟหลัก Version 1.1a
 * [https://amandarine-frontier.web.app](https://amandarine-frontier.web.app)
 * [https://amandarine-frontier.firebaseapp.com](https://amandarine-frontier.firebaseapp.com)
+(ทั้งสองลิงก์เป็นเซิร์ฟเดียวกัน)
+
+host กำลังทดสอบ 1.19
+* [https://enirehtan.firebase.app.com](https://enirehtan.firebase.app.com)
+(ล็อกอินได้เฉพาะกูเกิล)
+
+หมายเหตุ: 1.[0-5]([a-z]) จะถือเป็น stable 1.[0-5][0-9] ถือเป็นเวอร์ชันทดลอง
 
 ## เนื้อเรื่อง
 
