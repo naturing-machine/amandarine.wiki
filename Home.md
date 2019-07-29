@@ -16,7 +16,8 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 
 หมายเหตุ:
 * 1.\[0-5\](\[a-z\]) จะถือเป็น stable 1.[0-4][0-9] ถือเป็นเวอร์ชันทดลอง
-* 1.5 จะเป็นเวอร์ชันสุดท้ายของ OnDaRun 1.9 ขึ้นไปจะเป็นเริ่มต้น Beta ของ Frontier (2.0)
+* 1.5 จะเป็นเวอร์ชันสุดท้ายของ OnDaRun
+* 1.9 ขึ้นไปจะเป็นเริ่มต้น Beta ของ Frontier (2.0)
 
 ## เนื้อเรื่อง
 
