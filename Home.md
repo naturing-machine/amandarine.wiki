@@ -14,7 +14,9 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 * [https://enirehtan.firebase.app.com](https://enirehtan.firebase.app.com)
 (ล็อกอินได้เฉพาะกูเกิล)
 
-หมายเหตุ: 1.\[0-5\](\[a-z\]) จะถือเป็น stable 1.[0-5][0-9] ถือเป็นเวอร์ชันทดลอง
+หมายเหตุ:
+* 1.\[0-5\](\[a-z\]) จะถือเป็น stable 1.[0-5][0-9] ถือเป็นเวอร์ชันทดลอง
+* 1.5 จะเป็นเวอร์ชันสุดท้ายของ OnDaRun 1.9 ขึ้นไปจะเป็น Beta ของ Frontier
 
 ## เนื้อเรื่อง
 
