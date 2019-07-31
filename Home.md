@@ -8,10 +8,12 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 🍛 เซิร์ฟหลัก (Version 1.1a)
 * [https://amandarine-frontier.web.app](https://amandarine-frontier.web.app)
 * [https://amandarine-frontier.firebaseapp.com](https://amandarine-frontier.firebaseapp.com)
+
 (ทั้งสองลิงก์เป็นเซิร์ฟเดียวกัน)
 
 🧪 เซิร์ฟทดสอบ (Version 1.19)
 * [https://enirehtan.firebase.app.com](https://enirehtan.firebase.app.com)
+
 (ล็อกอินได้เฉพาะกูเกิล)
 
 หมายเหตุ:
