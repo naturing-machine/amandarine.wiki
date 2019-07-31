@@ -18,7 +18,7 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 * 1.5 จะเป็นเวอร์ชันสุดท้ายของ OnDaRun
 * 1.9 ขึ้นไปจะเป็นเริ่มต้น Beta ของ Frontier (2.0)
 
-## เนื้อเรื่อง
+### เนื้อเรื่อง
 
 ชื่อ Amandarine Frontier มาจาก A Mandarine ส่วน Frontier หมายถึงเรื่องราวการเดินทางของ Amandarine ไปยังดินแดนต่าง ๆ เพื่อปลูกส้มที่จะนำมาปรุงยาอายุวัฒนะ
 
