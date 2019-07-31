@@ -1,4 +1,4 @@
-## Amandarine ![🏃‍♀️](https://raw.githubusercontent.com/naturing-machine/amandarine/master/Resources/running-nobag.gif "Amandarine Frontier : OnDaRun") Frontier wiki!
+## Amandarine ![🏃‍♀️](https://raw.githubusercontent.com/naturing-machine/amandarine/master/Resources/running-nobag.gif "Amandarine Frontier : OnDaRun") Frontier Wiki!
 
 Yet another browser game, based on a true story with a frenetic touch. A tale of a young maiden who went running a race against her own shadow.
 
