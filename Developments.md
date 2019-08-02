@@ -4,7 +4,7 @@
 
 ## ลำดับงานล่าสุด
 
-ติดตามลำดับการพัฒนาได้ที่ [Projects](https://github.com/naturing-machine/amandarine/projects)**
+ติดตามลำดับการพัฒนาได้ที่ [Projects](https://github.com/naturing-machine/amandarine/projects)
 
 # ส่วนต่อประสานกับผู้ใช้
 
