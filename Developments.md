@@ -20,7 +20,7 @@
 
 # ต้องการร่วมงานกับเรา?
 
-อ่าน [[การร่วมงาน|Contributions]] สั้น ๆ ก็ ไม่รับ! แต่ pull request ก็จะดูค่ะ
+อ่าน [[การร่วมงาน|Contributions]] สั้น ๆ ก็ ไม่รับ! แต่ถ้า pull request มาก็จะดูค่ะ ส่วนหนึ่งเนื่องจากเป็นแฟนเกม จึงไม่อยากมีปัญหาทีหลังค่ะ
 
 # AMANDARINE 👟🍊🚀 TRILOGY
 * [[Amandarine 👟 OnDaRun|Development/On Da Run]]
