@@ -1,4 +1,7 @@
 # ลำดับงานและการพัฒนา
+
+คว้า[เป็ดยาง](https://en.wikipedia.org/wiki/Rubber_duck_debugging)โดด[น้ำตก](https://en.wikipedia.org/wiki/Waterfall_model) น้ำลึกก็[ฟื้น](https://www.youtube.com/watch?v=gYkACVDFmeg) น้ำตื้นก็[ตาย](https://www.youtube.com/watch?v=PAZEZfkM2YQ)
+
 ## ระบบวิ่ง Amandarine 👟 OnDaRun
 
 **ส่วนนี้ถูกย้ายเข้าไปอยู่ในหน้า [Projects](https://github.com/naturing-machine/amandarine/projects)**
