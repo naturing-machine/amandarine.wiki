@@ -4,6 +4,10 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 
 โครงการนี้เป็นโครงการสาธารณะ (public domain) ทุกคนสามารถนำส่วนหนึ่งส่วนใดหรือทั้งหมดไปใช้โดยไม่ต้องขออนุญาตผู้พัฒนา (ขอให้ภาระในการตรวจสอบความเหมาะสมต่าง ๆ เป็นของผู้นำไปใช้ และหากมีข้อสงสัยใด ๆ ก็สามารถให้คำปรึกษา[ทางทวิตเตอร์](https://twitter.com/naturingmachine)ได้ค่ะ)
 
+### News & Updates
+
+[![First Minigame!](https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364)](https://youtu.be/vX9vKOUOU5E "First Minigame!")
+
 ### เว็บไซต์สำหรับตัวเกม
 
 🍛 เซิร์ฟหลัก (Version 1.1a)
@@ -19,9 +23,6 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 * 1.5 จะเป็นเวอร์ชันสุดท้ายของ OnDaRun
 * 1.9 ขึ้นไปจะเป็นเริ่มต้น Beta ของ Frontier (2.0)
 
-### News & Updates
-
-[![First Minigame!](https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364)](https://youtu.be/vX9vKOUOU5E "First Minigame!")
 
 ### รายละเอียดของเกม
 
