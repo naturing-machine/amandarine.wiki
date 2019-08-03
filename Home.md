@@ -7,7 +7,7 @@ Yet another browser game, based on a true story with a frenetic touch. A tale of
 ### News & Updates
 * มินิเกมที่กำลังอยู่ระหว่างพัฒนาปรับแต่ง จะถูกเพิ่มเข้ามาหลัง v1.2 โดยการเข้ามาโหมดนี้จะต้องวิ่งไปชนหนอนก่อน ขอบาลานซ์ซักพักค่ะ (ในภาคฟรอนเทียร์มันจะเปลี่ยนเป็นไส้เดือน~วายร้ายในนิทานเรื่องหนึ่ง~มาคอยช่วยพรวนดินนะคะ พอดีเนื่องจากภาคแรกเรายังไม่ได้เริ่มเพาะปลูกเลยลงหนอนไปก่อน แต่ก็อาจจะเอาไว้ส่งหนอนไปขโมยส้มฟาร์มข้าง ๆ ได้ ไว้ค่อยตัดสินใจว่าจะให้มีอินเตอร์แอคชันระหว่างผู้ใช้มากแค่ไหน)
 
-[![First Minigame!](https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364)](https://youtu.be/vX9vKOUOU5E "First Minigame!")
+[![First Minigame!](https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364)](https://youtu.be/qlO4akYH3jg "First Minigame!")
 
 ### เว็บไซต์สำหรับตัวเกม
 
