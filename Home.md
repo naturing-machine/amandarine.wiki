@@ -13,7 +13,7 @@
 
 <p align="center">
 <a href="https://youtu.be/apkFIfmPcnY"><img width="494" height="364" src="https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364"></a><br>
-ใครอยากลองสามารถเข้า<a href="https://enirehtan.firebaseapp.com">เซิร์ฟทดสอบ</a> พอเข้าเกมแล้วกด W ได้ค่ะ<br>(ข้ามไปให้พ้น intro ก่อนเดี๋ยวซาวด์ยังไม่โหลด)
+ใครอยากลองสามารถเข้า<a href="https://enirehtan.firebaseapp.com">เซิร์ฟทดสอบ</a> พอเข้าเกมแล้วกด W ได้ค่ะ แต่ไม่มีคะแนนให้นะะค<br>(ข้ามไปให้พ้น intro ก่อนเดี๋ยวซาวด์ยังไม่โหลด)
 </p>
 
 ### Services
