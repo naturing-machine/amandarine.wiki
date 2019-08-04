@@ -19,20 +19,18 @@
     <th> เซิร์ฟ </th>
     <th>Version</th>
     <th> URL </th>
-<th> หมายเหตุ </th>
+    <th> หมายเหตุ </th>
   </tr>
   <tr>
     <td>🍛 เซิร์ฟหลัก </td>
     <td>1.1a</td>
-    <td>
-<a href="https://amandarine-frontier.web.app">https://amandarine-frontier.web.app</a> 
-</td>
+    <td><a href="https://amandarine-frontier.web.app">https://amandarine-frontier.web.app</a> </td>
+    <td></td>
   </tr>
   <tr>
     <td>👩🏻‍🍳 เซิร์ฟทดสอบ </td><td>1.19</td>
-    <td>
-<a href="https://enirehtan.firebaseapp.com">https://enirehtan.firebaseapp.com</a>
-</td><td> ล็อกอินได้เฉพาะกูเกิล </td>
+    <td><a href="https://enirehtan.firebaseapp.com">https://enirehtan.firebaseapp.com</a></td>
+    <td> ล็อกอินได้เฉพาะกูเกิล </td>
   </tr>
 </table>
 
