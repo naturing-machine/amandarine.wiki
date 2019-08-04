@@ -16,7 +16,7 @@
 </p>
 <table>
   <tr>
-    <th>🍛 เซิร์ฟ </th>
+    <th> เซิร์ฟ </th>
     <th>Version</th>
     <th>
 URL 
