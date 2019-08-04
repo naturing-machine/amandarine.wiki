@@ -14,16 +14,16 @@
 <p align="center">
 <img width="494" height="364" src="https://docs.google.com/drawings/d/e/2PACX-1vTMJi7mz6iWC157CMLHv4sH51B7fWXCQO_JH4n7GEk2xFW5x3RYZYmANNhhZhUzIGvu8PGUfbF4NnBI/pub?w=494&h=364">
 </p>
-
-### เว็บไซต์สำหรับตัวเกม
-
-🍛 เซิร์ฟหลัก (Version 1.1a)
-* <https://amandarine-frontier.web.app>
-
-👩🏻‍🍳 เซิร์ฟทดสอบ (Version 1.19)
-* <https://enirehtan.firebaseapp.com>
-
-(ล็อกอินได้เฉพาะกูเกิล)
+<table>
+  <tr>
+    <td>🍛 เซิร์ฟหลัก (Version 1.1a)</td>
+    <td><https://amandarine-frontier.web.app></td>
+  </tr>
+  <tr>
+    <td>👩🏻‍🍳 เซิร์ฟทดสอบ (Version 1.19)</td>
+    <td><https://enirehtan.firebaseapp.com> (ล็อกอินได้เฉพาะกูเกิล)</td>
+  </tr>
+</table>
 
 หมายเหตุ:
 * 1.\[0-5\](\[a-z\]) จะถือเป็น stable 1.[0-4][0-9] ถือเป็นเวอร์ชันทดลอง
