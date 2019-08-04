@@ -18,9 +18,8 @@
   <tr>
     <th> เซิร์ฟ </th>
     <th>Version</th>
-    <th>
-URL 
-</th>
+    <th> URL </th>
+<th> หมายเหตุ </th>
   </tr>
   <tr>
     <td>🍛 เซิร์ฟหลัก </td>
@@ -32,8 +31,8 @@ URL
   <tr>
     <td>👩🏻‍🍳 เซิร์ฟทดสอบ </td><td>1.19</td>
     <td>
-<a href="https://enirehtan.firebaseapp.com">https://enirehtan.firebaseapp.com</a> (ล็อกอินได้เฉพาะกูเกิล)
-</td>
+<a href="https://enirehtan.firebaseapp.com">https://enirehtan.firebaseapp.com</a>
+</td><td> ล็อกอินได้เฉพาะกูเกิล </td>
   </tr>
 </table>
 
