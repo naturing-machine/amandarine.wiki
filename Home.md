@@ -40,10 +40,8 @@
 * 1.9 ขึ้นไปจะเป็นเริ่มต้น Beta ของ Frontier (2.0)
 
 
-### รายละเอียดของเกม
+### เกี่ยวกับเกม
 
-ชื่อ Amandarine Frontier มาจาก A Mandarine ส่วน Frontier หมายถึงเรื่องราวการเดินทางของ Amandarine ไปยังดินแดนต่าง ๆ เพื่อปลูกส้มที่จะนำมาปรุงยาอายุวัฒนะ
-
-[[อ่านเนื้อเรื่องหลัก Amandarine🍊Frontier|Amandarine Frontier]]
-
-เกมจะแบ่งการพัฒนาออกเป็น 3 ภาคย่อย อ่าน [[ลำดับงานและการพัฒนา|Developments]]
+* ชื่อ Amandarine Frontier มาจาก A Mandarine ส่วน Frontier หมายถึงเรื่องราวการเดินทางของ Amandarine ไปยังดินแดนต่าง ๆ เพื่อปลูกส้มที่จะนำมาปรุงยาอายุวัฒนะ
+* [[อ่านเนื้อเรื่องหลัก Amandarine🍊Frontier|Amandarine Frontier]]
+* เกมจะแบ่งการพัฒนาออกเป็น 3 ภาคย่อย อ่าน [[ลำดับงานและการพัฒนา|Developments]]
