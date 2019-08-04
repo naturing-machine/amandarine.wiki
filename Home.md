@@ -18,13 +18,13 @@
   <tr>
     <td>🍛 เซิร์ฟหลัก (Version 1.1a)</td>
     <td>
-<https://amandarine-frontier.web.app>
+<a href="https://amandarine-frontier.web.app">https://amandarine-frontier.web.app</a> 
 </td>
   </tr>
   <tr>
     <td>👩🏻‍🍳 เซิร์ฟทดสอบ (Version 1.19)</td>
     <td>
-<https://enirehtan.firebaseapp.com> (ล็อกอินได้เฉพาะกูเกิล)
+<a href="https://enirehtan.firebaseapp.com">https://enirehtan.firebaseapp.com</a> (ล็อกอินได้เฉพาะกูเกิล)
 </td>
   </tr>
 </table>
