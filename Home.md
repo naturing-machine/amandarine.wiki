@@ -1,6 +1,6 @@
 ## Amandarine ![🏃‍♀️](https://raw.githubusercontent.com/naturing-machine/amandarine/master/Resources/running-nobag.gif "Amandarine Frontier : OnDaRun") Frontier Wiki!
 
-> Yet another browser game, based on a true story with a frenetic touch. A tale of a young maiden who went running a race against her own shadow.
+> Yet another browser game, based on a true story with a frenetic touch. A tale of a young maiden who went running a race against her own shadow ⏩
 
 โครงการนี้เป็นโครงการสาธารณะ (public domain) ทุกคนสามารถนำส่วนหนึ่งส่วนใดหรือทั้งหมดไปใช้โดยไม่ต้องขออนุญาตผู้พัฒนา (ขอให้ภาระในการตรวจสอบความเหมาะสมต่าง ๆ เป็นของผู้นำไปใช้ และหากมีข้อสงสัยใด ๆ ก็สามารถให้คำปรึกษา[ทางทวิตเตอร์](https://twitter.com/naturingmachine)ได้ค่ะ)
 
