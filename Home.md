@@ -1,3 +1,3 @@
 Abandoned.
 
-> Why? By harshly criticizing one of her work (Not that I am apologizing), I was banned from her official page. Hence I have no choice but leaving this thing alone. I wish I could continue working on it; there are bits I wish I could finish. But just be aware that it never was my decision to abandon the project/her and this note is to point that out. And that I'm still over here safe and sound.
+> Why? By harshly criticizing one of her work (Not that I am apologizing), I was banned from her official page. Hence I have no choice but leaving this thing alone. I wish I could continue working on it; there are bits I wish I could finish. But just be aware that it never was my decision to abandon the project/her and this note is to point that out; I didn't give up.
